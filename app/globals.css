@@ -1,6 +1,0 @@
-@import "tailwindcss";
-@theme { --color-sol: #ffc905; --color-brasa: #e30613; }
-body { @apply bg-white text-black antialiased; }
-input, select { @apply w-full rounded-md border border-neutral-400 p-3; }
-button, .btn { @apply inline-block rounded-md bg-sol px-5 py-3 font-bold text-black cursor-pointer; }
-:focus-visible { outline: 3px solid var(--color-brasa); outline-offset: 2px; }
