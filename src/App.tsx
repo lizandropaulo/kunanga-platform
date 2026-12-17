@@ -91,7 +91,7 @@ function App(){
     </header>
     <div className="workspace">
       <aside className={`sidebar ${mobileOpen?'open':''}`}>
-        <div className="profile-mini"><div className="avatar large">{profile?.avatar_url?<img src={profile.avatar_url} alt="Fotografia do perfil"/>:(profile?.full_name||session.user.email||'K').slice(0,1).toUpperCase())}</div><strong>{profile?.full_name||'Completa o teu perfil'}</strong><span>{profile?.headline||session.user.email}</span><button onClick={()=>changeSection('perfil')}>Ver perfil <ArrowRight size={13}/></button></div>
+        <div className="profile-mini"><div className="avatar large">{profile?.avatar_url?<img src={profile.avatar_url} alt="Fotografia do perfil"/>:(profile?.full_name||session.user.email||'K').slice(0,1).toUpperCase()}</div><strong>{profile?.full_name||'Completa o teu perfil'}</strong><span>{profile?.headline||session.user.email}</span><button onClick={()=>changeSection('perfil')}>Ver perfil <ArrowRight size={13}/></button></div>
         <div className="side-label">ESPAÇO DE TRABALHO</div>
         <nav>{sections.filter(s=>s.id!=='candidaturas'||profile?.account_type==='organization').map(s=><button key={s.id} className={`nav-item ${section===s.id?'active':''}`} onClick={()=>changeSection(s.id)}><s.icon size={18}/>{s.label}{s.id==='mensagens'&&<span className="nav-dot"/>}</button>)}</nav>
         <div className="sidebar-bottom"><div className="brand-note"><span className="brand-mark">K</span><div><b>O teu próximo passo.</b><small>Começa aqui.</small></div></div><button className="nav-item" onClick={()=>notify('Centro de ajuda: contacto@kunanga.ao (configurar antes do lançamento).')}><ShieldCheck size={18}/>Ajuda e segurança</button></div>
