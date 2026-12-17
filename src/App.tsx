@@ -7,13 +7,19 @@ import type { Opportunity, OpportunityType, Post, Profile } from './lib/types';
 
 const sections = [
   {id:'inicio',label:'Visão geral',icon:Home}, {id:'comunidade',label:'Comunidade',icon:Users},
+  {id:'rede',label:'A minha rede',icon:Users},
   {id:'emprego',label:'Emprego',icon:BriefcaseBusiness}, {id:'estagio',label:'Estágios',icon:Activity},
   {id:'bolsa',label:'Bolsas de estudo',icon:GraduationCap}, {id:'formacao',label:'Formações',icon:BookOpen},
   {id:'mensagens',label:'Mensagens',icon:MessageCircle}, {id:'notificacoes',label:'Notificações',icon:Bell}, {id:'perfil',label:'Meu perfil',icon:UserRound},
   {id:'definicoes',label:'Definições',icon:Settings}
 ] as const;
 type Section = typeof sections[number]['id'];
-const typeLabels: Record<OpportunityType,string> = {emprego:'Emprego',estagio:'Estágio',bolsa:'Bolsa de estudo',formacao:'Formação'};
+const typeLabels: Record<string, string> = {
+  emprego: 'Emprego',
+  estagio: 'Estágio',
+  bolsa: 'Bolsa de estudo',
+  formacao: 'Formação'
+};
 
 function App(){
   const [session,setSession] = useState<any>(null);
